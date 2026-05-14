@@ -1,18 +1,14 @@
 # Changelog
 
-All notable changes to this project will be documented in this file.
-
-## [Unreleased]
+## Unreleased — May 2026
 
 ### Added
-- Initial project setup
-- Core functionality implementation
-- Database schema and migrations
-- CI/CD pipeline configuration
+- Report exporters: markdown and JSON with severity ordering and counts
+- Reporting tests
+- Public roadmap document
+- README rewritten as a plain professional reference
 
-### Changed
-- README documentation updates
-- Dependency version updates
+## 2026-07-08
 
-### Fixed
-- Minor bug fixes and improvements
+### Added
+- Initial release: recon, SAST, exploit and post-exploit agents
